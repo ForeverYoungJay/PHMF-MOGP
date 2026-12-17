@@ -1,0 +1,27 @@
+{
+  "seed": 20260803,
+  "outer_folds": [0, 1, 2, 3, 4],
+  "inner_folds": 5,
+  "selection_epochs": 12,
+  "final_epochs": 120,
+  "patience": 15,
+  "batch_size": 512,
+  "learning_rate": 0.02,
+  "mc_samples": 500,
+  "device": "cpu",
+  "stage1_candidates": [
+    {"name": "s1_q2_m64_phys", "num_latents": 2, "num_inducing": 64, "use_interactions": true},
+    {"name": "s1_q3_m64_phys", "num_latents": 3, "num_inducing": 64, "use_interactions": true},
+    {"name": "s1_q3_m96_phys", "num_latents": 3, "num_inducing": 96, "use_interactions": true},
+    {"name": "s1_q3_m128_phys", "num_latents": 3, "num_inducing": 128, "use_interactions": true},
+    {"name": "s1_q4_m96_phys", "num_latents": 4, "num_inducing": 96, "use_interactions": true},
+    {"name": "s1_q3_m96_no_interactions", "num_latents": 3, "num_inducing": 96, "use_interactions": false}
+  ],
+  "stage2_candidates": [
+    {"name": "s2_q2_m32_phys", "num_latents": 2, "num_inducing": 32, "use_interactions": true},
+    {"name": "s2_q3_m32_phys", "num_latents": 3, "num_inducing": 32, "use_interactions": true},
+    {"name": "s2_q3_m64_phys", "num_latents": 3, "num_inducing": 64, "use_interactions": true},
+    {"name": "s2_q3_m64_no_interactions", "num_latents": 3, "num_inducing": 64, "use_interactions": false}
+  ],
+  "base_config": "configs/phmf_smoke.json"
+}
